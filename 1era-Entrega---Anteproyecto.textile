@@ -16,10 +16,10 @@ INTRODUCCIÓN
 
 En esta propuesta de proyecto se presentará el esquema con el cual se trabajará, el cual viene dado de la siguiente manera:
 
--Circuito de protección
--Canal de adquisición de datos
--Procesamiento
--Interfaz gráfica 
+-Circuito de protección.
+-Canal de adquisición de datos.
+-Procesamiento  de datos.
+-Interfaz gráfica.
 
 Dado este desglose, se tiene el siguiente objetivo principal:
 
@@ -28,8 +28,11 @@ Dado este desglose, se tiene el siguiente objetivo principal:
 ESPECIFICACIONES:
 
 -Modos de operación: Sonar, Lidar y Fusión.
+-Rango de 30mm a 80mm.
 -Comunicación vía Bluetooth (100m, 2.4 GHz, BW: 500kbps).
 -Motor de pasos.
 -Sensores ultrasónico de distancia (SRF04) e infrarrojo de distancia (SHARP GP2Y0A21YK).
 -Posición cero (opto-switch).
 -Microcontrolador DEMOQE128. 
+
+DIAGRAMAS DE BLOQUES GENERAL DEL PROYECTO:
