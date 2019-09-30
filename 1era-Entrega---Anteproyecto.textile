@@ -37,4 +37,4 @@ ESPECIFICACIONES:
 
 DIAGRAMAS DE BLOQUES GENERAL DEL PROYECTO:
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/tree/master/docs/Imagenes_Anteproyecto(1)/Diagrama_General.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Diagrama_General.PNG!
