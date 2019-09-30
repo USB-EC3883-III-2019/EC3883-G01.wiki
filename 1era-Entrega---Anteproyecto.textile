@@ -56,3 +56,13 @@ Donde se establecieron 12 bits para el Lidar debido a que es la resolución máx
 Finalmente, para la interfaz en la PC se tiene:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Diagrama_Interfaz.PNG!
+
+Para graficar en MATLAB se considerarán varias opciones que presentan para mostrar datos de los sensores, entre ellos estan LidarScan y Slam Map Builder. Cada uno presenta facilidades al momento de tratar con los datos provenientes del microcontrolador para realizar un mapeo de lo que cada sensor vaya detectando. 
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Plot_Lidar.PNG!
+
+El Slam Map Builder luce de la siguiente manera: 
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Plot_Lidar_Slam.PNG!
+
+Se continuará la investigación de cuál método resulte más conveniente.
