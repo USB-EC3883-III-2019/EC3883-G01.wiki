@@ -36,3 +36,5 @@ ESPECIFICACIONES:
 -Microcontrolador DEMOQE128. 
 
 DIAGRAMAS DE BLOQUES GENERAL DEL PROYECTO:
+
+!(docs/Imagenes_Anteproyecto(1)/Diagrama_General.PNG)!
