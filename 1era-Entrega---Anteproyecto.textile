@@ -43,3 +43,6 @@ Para la etapa de acondicionamiento solo se empleará el circuito de protección 
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Diagrama_Acondicionamiento.PNG!
 
+En la etapa del microcontrolador estará dada de la siguiente manera: 
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Diagrama_Microcontrolador.PNG!
