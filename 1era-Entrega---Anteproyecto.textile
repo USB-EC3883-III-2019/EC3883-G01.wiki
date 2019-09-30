@@ -5,9 +5,31 @@ Asignatura: Laboratorio de Proyectos III
 Código: EC-3883
 Trimestre: Septiembre – Diciembre 2019
 
-1era ENTREGA ANTEPROYECTO: TÍTULO
+1era ENTREGA ANTEPROYECTO: SOLINDAR (Sonar/Lidar)
 
 Integrantes del grupo:
 Fulvio D’Adazzio Carnet: 07-40794
 Harold Harting Carnet: 14-10477
 Sección: 1 Grupo: 1
+
+INTRODUCCIÓN
+
+En esta propuesta de proyecto se presentará el esquema con el cual se trabajará, el cual viene dado de la siguiente manera:
+
+-Circuito de protección
+-Canal de adquisición de datos
+-Procesamiento
+-Interfaz gráfica 
+
+Dado este desglose, se tiene el siguiente objetivo principal:
+
+-Elaboración de un SONAR/LIDAR de dos dimensiones de bajo costo y con fusión sensorial.
+
+ESPECIFICACIONES:
+
+-Modos de operación: Sonar, Lidar y Fusión.
+-Comunicación vía Bluetooth (100m, 2.4 GHz, BW: 500kbps).
+-Motor de pasos.
+-Sensores ultrasónico de distancia (SRF04) e infrarrojo de distancia (SHARP GP2Y0A21YK).
+-Posición cero (opto-switch).
+-Microcontrolador DEMOQE128. 
