@@ -46,3 +46,9 @@ Para la etapa de acondicionamiento solo se empleará el circuito de protección 
 En la etapa del microcontrolador estará dada de la siguiente manera: 
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Diagrama_Microcontrolador.PNG!
+
+Para el empaquetado (codificación de datos) se acordó en conjunto con los demás grupos el siguiente esquema:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(1)/Empaquetado.PNG!
+
+Donde se establecieron 12 bits para el Lidar debido a que es la resolución máxima del ADC del microcontrolador. El sonar dispondrá de 9 bits y para la posición 6 bits. (18000us es el tiempo para detectar la distancia máxima y 58us es factor de conversión de tiempo a distancia del sensor). De modo que los 310cm es la máxima distancia posible que se puede detectar.
