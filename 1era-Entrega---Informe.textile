@@ -53,7 +53,18 @@ Para la interfaz se contaba con un diseño demo previo que consta de 1 display p
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Demo_Interfaz.PNG!
 
-Se probó el activar y desactivar del display ambos modos. A continuación se muestra solamente el modo LIDAR en pantalla:
+Se probó el activar y desactivar del display ambos modos. A continuación, se muestra solamente el modo LIDAR en pantalla:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Demo_Interfaz_Solo_Lidar.PNG!
+
+Para realizar esta prueba, se implementaron arreglos de datos aleatorios para simular los datos obtenidos por el sonar y el lidar. Se utilizaron las siguientes sentencias:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Plot_PolarAxes_Prueba.PNG!
+
+Finalmente, para esta versión demo se implementó el guardado de datos en un documento de texto. Para ello se muestra a continuación los comandos empleados y la visualización del resultado final del log obtenido:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Demo_Log.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Log_Demo.PNG!
+
 
