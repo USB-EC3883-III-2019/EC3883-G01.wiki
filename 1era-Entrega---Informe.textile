@@ -3,7 +3,7 @@ Departamento de Electrónica y Circuitos
 Profesor: Novel Certad
 Asignatura: Laboratorio de Proyectos III
 Código: EC-3883
-Semestre: Septiembre – Diciembre 2019
+Trimestre: Septiembre – Diciembre 2019
 
 TITULO
 
@@ -15,9 +15,7 @@ Sección: 1 Grupo: 1
 En esta propuesta de proyecto se presenta el esquema con el cual se realizará la adquisición de datos de un sonar y un lidar, el cual se divide a modo general en 3 partes, canal de adquisición de datos y protección, procesamiento digital y la interfaz gráfica con la interpretación de las señales de entrada. Dado este desglose, se tienen 3 objetivos principales: 
 
 • Elaborar un sistema de adquisición y acondicionamiento de datos apto para el DEMOQE128, que será el microcontrolador a usar. 
-
 • Codificar un programa que permita a nuestro microcontrolador procesar los datos y entregarlos a la PC, además de implementar los distintos modos de operación para cada sensor. 
-
 • Desarrollar de una interfaz para lograr la visualización de la señal obtenida en la PC.
 
 ESPECIFICACIONES DEL PROYECTO
