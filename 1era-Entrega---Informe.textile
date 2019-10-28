@@ -61,10 +61,8 @@ Para realizar esta prueba, se implementaron arreglos de datos aleatorios para si
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Plot_PolarAxes_Prueba.PNG!
 
-Finalmente, para esta versión demo se implementó el guardado de datos en un documento de texto. Para ello se muestra a continuación los comandos empleados y la visualización del resultado final del log obtenido:
-
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Demo_Log.PNG!
+Finalmente, para esta versión demo, se implementó el guardado de datos en un documento de texto. Para ello se muestra a continuación los comandos empleados y la visualización del resultado final del log obtenido:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Log_Demo.PNG!
 
-
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz_Demo/Demo_Log.PNG!
