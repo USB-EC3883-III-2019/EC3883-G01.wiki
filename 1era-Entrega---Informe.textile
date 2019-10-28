@@ -5,12 +5,14 @@ Asignatura: Laboratorio de Proyectos III
 Código: EC-3883
 Trimestre: Septiembre – Diciembre 2019
 
-TITULO
+SOLINDAR (Sonar/Lidar)
 
 Integrantes del grupo:
 Fulvio D’Adazzio Carnet: 07-40794
 Harold Harting Carnet: 14-10477
 Sección: 1 Grupo: 1
+
+INTRODUCCIÓN
 
 En esta propuesta de proyecto se presenta el esquema con el cual se realizará la adquisición de datos de un sonar y un lidar, el cual se divide a modo general en 3 partes, canal de adquisición de datos y protección, procesamiento digital y la interfaz gráfica con la interpretación de las señales de entrada. Dado este desglose, se tienen 3 objetivos principales: 
 
@@ -18,24 +20,33 @@ En esta propuesta de proyecto se presenta el esquema con el cual se realizará l
 • Codificar un programa que permita a nuestro microcontrolador procesar los datos y entregarlos a la PC, además de implementar los distintos modos de operación para cada sensor. 
 • Desarrollar de una interfaz para lograr la visualización de la señal obtenida en la PC.
 
-ESPECIFICACIONES DEL PROYECTO
+Dado este desglose, el objetivo principal constituye la elaboración de un SONAR/LIDAR de dos dimensiones de bajo costo y con fusión sensorial.
 
-• Modos de operación: Sonar, Lidar y Fusion.
-• Hardware:   
-• Software: interfaz de usuario que permita la visualización de las alarmas respectivas. 
+ESPECIFICACIONES:
+
+-Modos de operación: Sonar, Lidar y Fusión.
+-Rango de 30mm a 80mm.
+-Comunicación vía Bluetooth (100m, 2.4 GHz, BW: 500kbps).
+-Motor de pasos.
+-Sensores ultrasónico de distancia (SRF04) e infrarrojo de distancia (SHARP GP2Y0A21YK).
+-Posición cero (opto-switch).
+-Microcontrolador DEMOQE128.  
 
 SISTEMA DE ADQUISICION DE DATOS: ACONDICIONAMIENTO DE LA SEÑAL
 
 Es necesario que la señal se encuentre dentro del rango de 0 a 3V para ser pasada al microcontrolador sin inconvenientes, es por esto el convertidor de nivel en esta etapa.  
 
+(IMAGENES)
+
 PROCESAMIENTO DE LA SEÑAL
 
 La señal analógica luego de pasar por la etapa de acondicionamiento pasará a ser convertida en una señal binaria por el conversor integrado (de 12 bits) en el microprocesador. 
 
+(IMAGENES)
 !https://github.com/Harting14/AFINADOR/blob/master/Imagenes(3)/Diagrama_Micro.PNG!
 
 INTERFAZ GRÁFICA
 
 Para esta última etapa, se decodifica la trama proveniente del microcontrolador y a través del protocolo de comunicación serial RS-232 se establece la transmisión de datos desde el microcontrolador a la PC.
 
-Para la interfaz se contaba con un diseño previo que consta de 1 display para visualizar las señales del lidar y sonar provenientes del microcontrolador. 
+Para la interfaz se contaba con un diseño demo previo que consta de 1 display para visualizar las señales del lidar y sonar provenientes del microcontrolador. 
