@@ -49,4 +49,6 @@ INTERFAZ GRÁFICA
 
 Para esta última etapa, se decodifica la trama proveniente del microcontrolador y a través del protocolo de comunicación serial RS-232 se establece la transmisión de datos desde el microcontrolador a la PC.
 
-Para la interfaz se contaba con un diseño demo previo que consta de 1 display para visualizar las señales del lidar y sonar provenientes del microcontrolador. 
+Para la interfaz se contaba con un diseño demo previo que consta de 1 display para visualizar las señales del lidar y sonar provenientes del microcontrolador. Botones para la selección de los modos. Una válvula que servirá como indicador para mostrar el valor de la posición (ángulo). Campos para mostrar la distancia y ángulo de los datos leídos por los sensores. Por último, se colocó un switch para habilitar o deshabilitar la opción para llevar un log con todos los datos leídos.
+
+Imagen Interfaz_Demo
