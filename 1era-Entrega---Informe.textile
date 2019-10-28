@@ -1,1 +1,43 @@
-Copiar encabezado
+Universidad Simón Bolívar
+Departamento de Electrónica y Circuitos
+Profesor: Novel Certad
+Asignatura: Laboratorio de Proyectos III
+Código: EC-3883
+Semestre: Septiembre – Diciembre 2019
+
+TITULO
+
+Integrantes del grupo:
+Fulvio D’Adazzio Carnet: 07-40794
+Harold Harting Carnet: 14-10477
+Sección: 1 Grupo: 1
+
+En esta propuesta de proyecto se presenta el esquema con el cual se realizará la adquisición de datos de un sonar y un lidar, el cual se divide a modo general en 3 partes, canal de adquisición de datos y protección, procesamiento digital y la interfaz gráfica con la interpretación de las señales de entrada. Dado este desglose, se tienen 3 objetivos principales: 
+
+• Elaborar un sistema de adquisición y acondicionamiento de datos apto para el DEMOQE128, que será el microcontrolador a usar. 
+
+• Codificar un programa que permita a nuestro microcontrolador procesar los datos y entregarlos a la PC, además de implementar los distintos modos de operación para cada sensor. 
+
+• Desarrollar de una interfaz para lograr la visualización de la señal obtenida en la PC.
+
+ESPECIFICACIONES DEL PROYECTO
+
+• Modos de operación: Sonar, Lidar y Fusion.
+• Hardware:   
+• Software: interfaz de usuario que permita la visualización de las alarmas respectivas. 
+
+SISTEMA DE ADQUISICION DE DATOS: ACONDICIONAMIENTO DE LA SEÑAL
+
+Es necesario que la señal se encuentre dentro del rango de 0 a 3V para ser pasada al microcontrolador sin inconvenientes, es por esto el convertidor de nivel en esta etapa.  
+
+PROCESAMIENTO DE LA SEÑAL
+
+La señal analógica luego de pasar por la etapa de acondicionamiento pasará a ser convertida en una señal binaria por el conversor integrado (de 12 bits) en el microprocesador. 
+
+!https://github.com/Harting14/AFINADOR/blob/master/Imagenes(3)/Diagrama_Micro.PNG!
+
+INTERFAZ GRÁFICA
+
+Para esta última etapa, se decodifica la trama proveniente del microcontrolador y a través del protocolo de comunicación serial RS-232 se establece la transmisión de datos desde el microcontrolador a la PC.
+
+Para la interfaz se contaba con un diseño previo que consta de 1 display para visualizar las señales del lidar y sonar provenientes del microcontrolador. 
