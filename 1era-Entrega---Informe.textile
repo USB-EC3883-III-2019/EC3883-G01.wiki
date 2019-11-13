@@ -44,7 +44,8 @@ La señal analógica luego de pasar por la etapa de acondicionamiento pasará a 
 
 !https://github.com/Harting14/AFINADOR/blob/master/Imagenes(3)/Diagrama_Micro.PNG!
 
-FULVIO
+FULVIO:
+IMAGENES CW EXPLICAR
 
 INTERFAZ GRÁFICA
 
