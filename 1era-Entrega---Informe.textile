@@ -105,9 +105,13 @@ Las funciones que se implementaron aparte del código en AppDesigner fueron las 
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Decoding.png!
 
+En decoding se implementó la lógica necesaria para desentramar los datos provenientes del puerto. Esto por supuesto, siguiendo el protocolo de comunicación ya establecido anteriormente.
+
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Conversion.png!
+
+En la conversión, se escala todas las variables de datos para su posterior uso en el display de la interfaz. Se multiplica el sonar por el factor de conversión ya calculado. La posición es escalada de acuerdo a los pasos totales del motor y se debe también transformar a radianes debido a que el Polar Axes empleado para la graficación requiere de variables en radianes para realizar las gráficas. Para el lidar, se empleó un polinomio de caracterización para adecuar la escala y que los datos muestren una medida aproximada en cms de la distancia medida. 
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Fusion.png!
 
-
+En el modo fusión se seleccionó entre las dos medidas de los sensores según el error en la distancia de la medida de cada uno para seleccionar según sea conveniente uno u otro. Si son parecidas las medidas, se realiza un promedio entre las dos y se grafica.
 
