@@ -81,5 +81,33 @@ A manera de demostración se muestran el sonar, lidar y la fusión por separados
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Fusion.png!
 
+Al activar el log se tiene como resultado:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Interfaz_LogSwitch.png!
+
+Y el archivo en donde son guardados se ve así:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Log.png!
+
+Ahora se detalla la programación implementada. En primer lugar se definieron todas las variables de uso pertinente para cumplir con lo propuesto.
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Interfaz_DefVariables.png!
+
+Luego se inicializaron como se muestra en la siguiente imágen:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Interfaz_InicVariables.png!
+
+Para la parte de decodificación se realizó como se muestra a continuación:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Interfaz_Decod.png!
+
+Las funciones que se implementaron aparte del código en AppDesigner fueron las siguientes:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Decoding.png!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Conversion.png!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Func_Fusion.png!
+
 
 
