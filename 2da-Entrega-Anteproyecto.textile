@@ -28,6 +28,8 @@ DIAGRAMA DE BLOQUES GENERAL DEL PROYECTO:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_General.PNG!
 
+Usando el proyecto anterior y la lógica de captar las mediciones de los sensores de distancia, se espera lograr la localización según la posición del motor de pasos de las torres correspondientes para efectuar la transmisión de datos entre ellas a través de sensores infrarrojos. Por otro lado se desarrollará una interfaz gráfica para tipos de usuario "Master" y "Slave" como software en la PC.
+
 ACONDICIONAMIENTO
 
 Para la etapa de acondicionamiento se tiene el siguiente esquema:
@@ -35,6 +37,8 @@ Para la etapa de acondicionamiento se tiene el siguiente esquema:
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_Acondicionamiento.PNG!
 
 MICROCONTROLADOR
+
+En esta etapa se propone realizar modulación de la información a enviar. Para esto, es necesario la implementación de un circuito que complemente las señales provenientes con el microcontrolador. Por ende, se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el motor. La modulación se realizará en conjunto con una salida PWM que pasará por una compuerta AND, esto con el objetivo de permitir la modulación por Hardware. Con esto, se espera reducir el trabajo para establecer las comunicaciones.
 
 Para la etapa del microcontrolador se tiene: 
 
