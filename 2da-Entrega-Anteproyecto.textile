@@ -12,6 +12,8 @@ Fulvio D’Adazzio Carnet: 07-40794
 Harold Harting Carnet: 14-10477
 Sección: 1 Grupo: 1
 
+INTRODUCCIÓN
+
 El proyecto consiste en el desarrollo de una red de comunicaciones entre torres. La finalidad es establecer la red de manera tal que sea posible la detección de la ubicación de la torre receptora por infrarrojo para enviar un mensaje escrito por el usuario. Se dividirá el rango de las torres en 6 zonas para facilitar este proceso de detección. La información será enviada a través del infrarrojo entre las torres y mediante comunicación serial entre la interfaz gráfica en la PC y el microcontrolador.
 
 Recursos a utilizar:
