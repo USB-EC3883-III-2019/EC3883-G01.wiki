@@ -69,17 +69,17 @@ Finalmente, para esta versión demo, se implementó el guardado de datos en un d
 
 Ya pasando a la version serial, se adaptó la interfaz en AppDesigner (Matlab 2018). El display final se elaboró de la siguiente manera:
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_SL.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_SL.png!
 
 Se implementaron botones de activación y desactivación de los distintos sensores, en este caso, se muestran ambos (sonar y lidar) en el display. A su vez, se dispone de un switch para activar el log de datos obtenidos en cada uno de los modos.
 
 A manera de demostración se muestran el sonar, lidar y la fusión por separados:
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Sonar.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Sonar.png!
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Lidar.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Lidar.png!
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Fusion.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/Interfaz/Display_Fusion.png!
 
 
 
