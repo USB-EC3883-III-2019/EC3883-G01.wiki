@@ -19,8 +19,8 @@ El proyecto consiste en el desarrollo de una red de comunicaciones entre torres.
 Recursos a utilizar:
 
 * DEMOQE128 con microcontrolador MC9S08QE128
+* Sensor Infrarrojo SHARP_GP2Y0A21YK
+* Sensor Ultrasónico SRF05
 * Receptor infrarrojo TSOP1136
-* Sensor Infrarrojo SHARP_GP2Y0A21YK (SONAR)
-* Sensor Ultrasónico SRF05 (LIDAR)
-* Motor paso a paso unipolar Datasheet
+* Motor de pasos
 
