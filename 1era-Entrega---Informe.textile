@@ -44,8 +44,23 @@ La señal analógica luego de pasar por la etapa de acondicionamiento pasará a 
 
 !https://github.com/Harting14/AFINADOR/blob/master/Imagenes(3)/Diagrama_Micro.PNG!
 
-FULVIO:
-IMAGENES CW EXPLICAR
+El codigo del mcirocontrolador se divide en 3 secciones basicamente, cada seccion controlada por una interrupcion distinta, y todas dentro de un ciclo infinito, primero tenemos la interrupcion del motor:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/CW/CW_Motor_Movement.png!
+
+Donde la variable motor se cambia a 1 cuando ocurra una interrupcion por timer para accerder al ciclo, la logica de este segmento es simple al trabajar con medios pasos tenemos 8 posibilidades y segun cada una de ellas se envia el codigo corresponiente, esto se logro obsevando los intervalos en los que cada bit se enciende o apaga y progamandolo de esa manera en 4 pines de salida del cable plano y enviadolos al motor, y el ciclo mas grande es simplemente las 72 posiciones que utilizamos para abarcar aproximadamente 270 grados y la logica apra que se devuelva.
+
+Luego tenemos el ciclo del sonar, que se rige por un capture
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/CW/CW_Detection_Sonar.png!
+
+El capture tiene una interrupcion cada vez que detecta un flanco (bien sea subida o bajada) este segmento simplemente detecta cual fue y si es subida resetea el timer del capture y cuadno es bajada  toma el timer, de esta manera sabemos el tiempo que la senal estuvo en "1".
+
+y por ultimo tenemos un bloque un poco mas complejo donde se manejan principalmente 3 cosas, el trigger del sonar, la data del lidar y el envio de datos
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/CW/CW_Lidar_SendData.png!
+
+tambien controlado por un timer, al entrar al ciclo primero envia el triger al sonar y enciende el timer de los 10microseg minimos dle trigger, el cual niega el pulso y se apaga, asegurando 1 solo trigger por ciclio de datos, el ADC esta configurado para convertir el pin donde lelga la senal del lidar, asi que cada vez que se quiera el dato simplemente se mide el ADC, ya con todos los datos necesario se procede al empaquetado/entramado, segun el esquema acordado como se puede observar en la imagen, y por ultimo se envia el paquete por el puerto serial.
 
 INTERFAZ GRÁFICA
 
