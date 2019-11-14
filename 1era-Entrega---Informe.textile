@@ -36,7 +36,7 @@ SISTEMA DE ADQUISICION DE DATOS: ACONDICIONAMIENTO DE LA SEÑAL
 
 Es necesario que la señal se encuentre dentro del rango de 0 a 3V para ser pasada al microcontrolador sin inconvenientes, es por esto el convertidor de nivel en esta etapa.  
 
-(IMAGENES PROTO)
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_1(1)/CW/Acondicionamiento_Adquisicion.jpg!
 
 PROCESAMIENTO DE LA SEÑAL
 
