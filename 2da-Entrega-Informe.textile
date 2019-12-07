@@ -64,9 +64,11 @@ El esquema propuesto contemplaba la siguiente metodología:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Logica_Interfaz.PNG!
 
-IMAGEN DISPLAY 
+Se elaboró el siguiente display en appdesigner de MATLAB 2018b:
 
-El usuario debe ser capaz de elegir las zonas donde están ubicadas las torres que se desean comunicar. También deberá introducir el mensaje que se desea enviar, además de recibir el mensaje cuando venga de alguna de las otras torres.
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display.PNG!
+
+Con este, el usuario es capaz de elegir las zonas donde están ubicadas las torres que se desean comunicar. También introduce el mensaje que se desea enviar, además de recibir el mensaje cuando venga de alguna de las otras torres.
 
 El protocolo de comunicación acordado a utilizar fue el siguiente:
 
@@ -74,4 +76,20 @@ El protocolo de comunicación acordado a utilizar fue el siguiente:
 
 Con esta codificación, se pueden realizar hasta 4 saltos para una ruta en específico y se puede enviar un mensaje de un byte, el cual se divide para poder cumplir con los requerimientos de tiempo del receptor infrarrojo. Dado el protocolo se implementaron las funciones de codificación y decodificación de la trama de datos que serían enviados por puerto serial desde el microcontrolador a la interfaz y viceversa.
 
-IMAGENES FUNCIONES
+https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Send.PNG
+
+https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Received.PNG
+
+Como se puede observar, en ellas se codifica el mensaje conforme el protocolo asignado y se envía al microcontrolador. La de recibido cumple la función de rearmar el mensaje a partir de la trama de bits recibido por el puerto.
+
+El código implementado en appdesigner es explicado a continuación:
+
+IMAGENES CODIGO
+
+Luego de explicado el código se mmuestran los casos posibles de mensajes a enviar y sus respectivas notificaciones que se pueden observar en la interfaz:
+
+IMAGENES CASOS POSIBLES
+
+Luego finalmente para cuando se recibe un mensaje se muestra de la siguiente manera (esto es similar para cualquier tipo de mensaje que se reciba, es decir, se muestra el valor númerico del mismo):
+
+IMAGEN MENSAJE RECIBIDO
