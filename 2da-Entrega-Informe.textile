@@ -112,7 +112,7 @@ Luego de explicado el código se mmuestran los casos posibles de mensajes a envi
 
 Caso mensajes ASCII:
 
-!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Ascii.PNG!
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Ascii_g.PNG!
 
 Casos mensajes binarios:
 
