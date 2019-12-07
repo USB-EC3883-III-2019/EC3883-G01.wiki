@@ -104,11 +104,31 @@ Finalmente en el caso ASCII, si un caracter no se encuentra en los especificados
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Ascii_Decimal.PNG!
 
+Para el caso binario, se verifica que el número introducido sea de solo 0s o 1s. Si el número tiene más de 8 dígitos se limita a este tamaño para enviarlo. Si se introduce una letra o números distintos de 0 o 1 da un mensaje de error.
+
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Bin.PNG!
 
 Luego de explicado el código se mmuestran los casos posibles de mensajes a enviar y sus respectivas notificaciones que se pueden observar en la interfaz:
 
-IMAGENES CASOS POSIBLES
+Caso mensajes ASCII:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Ascii.PNG!
+
+Casos mensajes binarios:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Bin_g.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Bin_b.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Bin_max.PNG!
+
+Casos mensajes decimales:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Decimal_g.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Decimal_b.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Decimal_max.PNG!
 
 Luego finalmente para cuando se recibe un mensaje se muestra de la siguiente manera (esto es similar para cualquier tipo de mensaje que se reciba, es decir, se muestra el valor númerico del mismo):
 
