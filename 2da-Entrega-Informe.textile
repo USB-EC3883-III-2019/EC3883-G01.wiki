@@ -5,7 +5,7 @@ Asignatura: Laboratorio de Proyectos III
 Código: EC-3883
 Trimestre: Septiembre – Diciembre 2019
 
-2da ENTREGA INFORME: TORRES DE COMUNICACIÓN
+2da ENTREGA INFORME: TORRES DE COMUNICACIÓN SOLINDAR
 
 Integrantes del grupo:
 Fulvio D’Adazzio Carnet: 07-40794
@@ -38,11 +38,11 @@ Para la etapa de acondicionamiento se tenía previamente el siguiente esquema:
 
 Esto se realizó de la siguiente forma:
 
-IMAGEN PROTO
+IMAGEN CIRCUITO PROTOBOARD
 
-MICROCONTROLADOR (Hardware)
+MICROCONTROLADOR
 
-Explicar F
+Explicacion F
 
 Para la etapa del microcontrolador se tiene: 
 
@@ -92,15 +92,15 @@ Luego se implementa el caso para cerrar el puerto serial. Además, se realizan l
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Asignacion_Zonas_Cierre_Puerto.PNG!
 
-Cuando se introducen tanto el mensaje como las zonas y se presiona el botón de envío, se procede a llamar a la función de codificación y mandaar la trama por el puerto serial. Luego de que es enviada se procede a entrar en un while(1) para quedar a la espera de un mensaje que se reciba eventualmente por el puerto. Cuando esto pasa se llama a la función de decodificación y se procede a mostrar el mensaje en el campo de mensaje recibido en la interfaz.
+Cuando se introducen tanto el mensaje como las zonas y se presiona el botón de envío, se procede a llamar a la función de codificación y enviar la trama por el puerto serial. Luego de que es enviada, se procede a entrar en un while(1) para quedar a la espera de un mensaje que se reciba eventualmente por el puerto. Cuando esto pasa, se llama a la función de decodificación y se procede a mostrar el mensaje en el campo de mensaje recibido en la interfaz.
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Send_Button.PNG!
 
-A continuación se detallan los condicionales empleados para discernir si un mensaje es adecuado o no para ser enviado, ya que solo se cuenta con un solo byte disponible para el mismo. Se agregó un campo DEFAULT que sirve para inicializar los valores en los campos de introducción de información en la interfaz, así como también para borrar los datos en los mismos (para enviar otro mensaje). Cuando se selecciona ASCII, se procede a tomar solo el primer caracter de la información introducida (letra, número o símbolo) y se verifica cuál fue introducido para asignarle su valor correspondiente en la tabal ASCII. Este valor será el que se envíe a traves del puerto serial. (Nota: no se incluyeron las letras mayúsculas, algunos símbolos especiales y letras con acentos).
+A continuación se detallan los condicionales empleados para discernir si un mensaje es adecuado o no para ser enviado, ya que solo se cuenta con un solo byte disponible para el mismo. Se agregó un campo DEFAULT que sirve para inicializar los valores en los campos de introducción de información en la interfaz, así como también para borrar los datos en los mismos (enviar otro mensaje). Cuando se selecciona ASCII, se procede a tomar solo el primer caracter de la información introducida (letra, número o símbolo) y se verifica cuál fue introducido para asignarle su valor correspondiente de la tabla ASCII. Este valor será el que se envíe a traves del puerto serial. (Nota: no se incluyeron las letras mayúsculas, algunos símbolos especiales y letras con acentos).
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Default_Ascii.PNG!
 
-Finalmente en el caso ASCII, si un caracter no se encuentra en los especificados se muestra un mensaje de error. Si por el contrario se introduce cualquiera que este dentro de los especificados es tomado y el led de OK to Send se coloca de color verde. Para el caso decimal se verifica que los datos introducidos sean números y esten dentro de 0 a 127 (decimales posibles de representar con un byte). Si cumplen se envía sin problemas, si el decimal se pasa de 127 se envía 127 al ser el máximo valor posible.
+Finalmente en el caso ASCII, si un caracter no se encuentra en los especificados se muestra un mensaje de error. Si por el contrario, se introduce cualquiera que esté dentro de los especificados, es tomado y el led de OK to Send se coloca de color verde. Para el caso decimal se verifica que los datos introducidos sean números y esten dentro de 0 a 127 (decimales posibles de representar con un byte). Si cumplen se envía sin problemas, si el decimal se pasa de 127 se envía 127 al ser el máximo valor posible.
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Ascii_Decimal.PNG!
 
@@ -130,6 +130,6 @@ Casos mensajes decimales:
 
 !https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Display_Decimal_max.PNG!
 
-Luego finalmente para cuando se recibe un mensaje se muestra de la siguiente manera (esto es similar para cualquier tipo de mensaje que se reciba, es decir, se muestra el valor númerico del mismo):
+Luego finalmente, para cuando se recibe un mensaje, se muestra de la siguiente manera (esto es similar para cualquier tipo de mensaje que se reciba, es decir, se muestra el valor númerico del mismo):
 
 IMAGEN MENSAJE RECIBIDO
