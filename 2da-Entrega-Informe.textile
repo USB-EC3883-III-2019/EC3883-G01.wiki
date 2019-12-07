@@ -1,1 +1,77 @@
-aa
+Universidad Simón Bolívar
+Departamento de Electrónica y Circuitos
+Profesor: Novel Certad
+Asignatura: Laboratorio de Proyectos III
+Código: EC-3883
+Trimestre: Septiembre – Diciembre 2019
+
+2da ENTREGA INFORME: TORRES DE COMUNICACIÓN
+
+Integrantes del grupo:
+Fulvio D’Adazzio Carnet: 07-40794
+Harold Harting Carnet: 14-10477
+Sección: 1 Grupo: 1
+
+INTRODUCCIÓN
+
+El proyecto consiste en el desarrollo de una red de comunicaciones entre torres. La finalidad es establecer la red de manera tal que sea posible la detección de la ubicación de la torre receptora por infrarrojo para enviar un mensaje escrito por el usuario. Se dividirá el rango de las torres en 6 zonas para facilitar este proceso de detección. La información será enviada a través del infrarrojo entre las torres y mediante comunicación serial entre la interfaz gráfica en la PC y el microcontrolador.
+
+Recursos a utilizar:
+
+* DEMOQE128 con microcontrolador MC9S08QE128
+* Sensor Infrarrojo SHARP_GP2Y0A21YK
+* Sensor Ultrasónico SRF05
+* Receptor infrarrojo TSOP1136
+* Motor de pasos
+
+DIAGRAMA DE BLOQUES GENERAL DEL PROYECTO:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_General.PNG!
+
+Usando el proyecto anterior y la lógica de captar las mediciones de los sensores de distancia, logró la localización según la posición del motor de pasos de las torres correspondientes para efectuar la transmisión de datos entre ellas a través de sensores infrarrojos. Por otro lado se desarrolló una interfaz gráfica para visualización del envío y recibimiento de los datos.
+
+ACONDICIONAMIENTO
+
+Para la etapa de acondicionamiento se tenía previamente el siguiente esquema:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_Acondicionamiento.PNG!
+
+Esto se realizó de la siguiente forma:
+
+IMAGEN PROTO
+
+MICROCONTROLADOR (Hardware)
+
+Explicar F
+
+Para la etapa del microcontrolador se tiene: 
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_Micro.PNG!
+
+Siguiendo la lógica previamente establecida se estrcuturó toda la codificación realizada en esta etapa. El esquema se muestra a continuación:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Logica_Micro.PNG!
+
+IMAGENES CODIGO CW y explicacion F
+
+INTERFAZ
+
+Del lado de la interfaz se tenía previsto el siguiente esquema:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Esquema_Interfaz.PNG!
+
+El esquema propuesto contemplaba la siguiente metodología:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Logica_Interfaz.PNG!
+
+IMAGEN DISPLAY 
+
+El usuario debe ser capaz de elegir las zonas donde están ubicadas las torres que se desean comunicar. También deberá introducir el mensaje que se desea enviar, además de recibir el mensaje cuando venga de alguna de las otras torres.
+
+El protocolo de comunicación acordado a utilizar fue el siguiente:
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Anteproyecto(2)/Protocolo.PNG!
+
+Con esta codificación, se pueden realizar hasta 4 saltos para una ruta en específico y se puede enviar un mensaje de un byte, el cual se divide para poder cumplir con los requerimientos de tiempo del receptor infrarrojo. Dado el protocolo se implementaron las funciones de codificación y decodificación de la trama de datos que serían enviados por puerto serial desde el microcontrolador a la interfaz y viceversa.
+
+IMAGENES FUNCIONES
