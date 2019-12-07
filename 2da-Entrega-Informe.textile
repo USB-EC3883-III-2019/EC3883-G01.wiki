@@ -76,15 +76,27 @@ El protocolo de comunicación acordado a utilizar fue el siguiente:
 
 Con esta codificación, se pueden realizar hasta 4 saltos para una ruta en específico y se puede enviar un mensaje de un byte, el cual se divide para poder cumplir con los requerimientos de tiempo del receptor infrarrojo. Dado el protocolo se implementaron las funciones de codificación y decodificación de la trama de datos que serían enviados por puerto serial desde el microcontrolador a la interfaz y viceversa.
 
-https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Send.PNG
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Send.PNG!
 
-https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Received.PNG
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Function_Received.PNG!
 
 Como se puede observar, en ellas se codifica el mensaje conforme el protocolo asignado y se envía al microcontrolador. La de recibido cumple la función de rearmar el mensaje a partir de la trama de bits recibido por el puerto.
 
 El código implementado en appdesigner es explicado a continuación:
 
-IMAGENES CODIGO
+EXPLICAR
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Inic_Variables_Puerto.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Asignacion_Zonas_Cierre_Puerto.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Send_Button.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Default_Ascii.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Ascii_Decimal.PNG!
+
+!https://github.com/USB-EC3883-III-2019/EC3883-G01/blob/master/docs/Imagenes_Informe_2(2)/Interfaz/Datatype_Bin.PNG!
 
 Luego de explicado el código se mmuestran los casos posibles de mensajes a enviar y sus respectivas notificaciones que se pueden observar en la interfaz:
 
